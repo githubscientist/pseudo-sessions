@@ -27,3 +27,7 @@ Version Control is a system that records changes to a file or set of files over 
 #### Distributed Version Control Systems (DVCS)
 
 - In a DVCS, each developer has a complete copy of the entire repository, including its history. Developers can work independently and commit changes to their local repository. When they are ready, they can push their changes to a shared remote repository or pull changes from others. Examples of DVCS include Git and Mercurial.
+
+#### Repository
+
+- Repository is a folder or a storage location where all the files, history, and metadata of a project are stored. 
