@@ -27,3 +27,11 @@ Version Control is a system that records changes to a file or set of files over 
 #### Distributed Version Control Systems (DVCS)
 
 - In a DVCS, each developer has a complete copy of the entire repository, including its history. Developers can work independently and commit changes to their local repository. When they are ready, they can push their changes to a shared remote repository or pull changes from others. Examples of DVCS include Git and Mercurial.
+
+#### Repository
+
+- Repository is a folder or a storage location where all the files, history, and metadata of a project are stored. 
+
+#### Commit
+
+- A commit is a snapshot of the changes made to the codebase at a specific point in time. It includes a message describing the changes, the author of the changes, and a unique identifier (hash) for that commit. Commits allow developers to track the history of their project and revert to previous versions if needed.
